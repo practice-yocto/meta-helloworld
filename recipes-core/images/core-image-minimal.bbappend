@@ -1,1 +1,1 @@
-IMAGE_INSTALL:append = " helloworld"
+# IMAGE_INSTALL:append = " helloworld"
